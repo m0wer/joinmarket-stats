@@ -1,0 +1,4 @@
+{"txid":"c89345d65e65e25258e976dc55f98372c343ba0272ae01cf669ee4cb12ea86e3","status":"unresolved","reason":"candidates"}
+{"txid":"eb810f761397256d3f9acb68c0a876cb9267f5782ac4236422974b3b99354961","status":"unresolved","reason":"search"}
+{"txid":"2189d2075fd970da62e599c63f3e8fd0050d7cc2b8d7eda57444c69d5fca798f","status":"unresolved","reason":"candidates"}
+{"txid":"3606f88dc925b541f139097b6e06db81fd9783ba2a1938110f89398cd4a17335","status":"identified","low":4484,"high":4484,"gains":[0,332,332,500,1660,1660]}

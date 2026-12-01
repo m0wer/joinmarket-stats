@@ -1,0 +1,4 @@
+{"txid":"c89345d65e65e25258e976dc55f98372c343ba0272ae01cf669ee4cb12ea86e3","height":978257,"timestamp":1796084568,"denomination":12500000,"makers":11,"status":"multi_input","ceiling_sats":null,"maker_gains":null,"network_fee":18998}
+{"txid":"eb810f761397256d3f9acb68c0a876cb9267f5782ac4236422974b3b99354961","height":978258,"timestamp":1796084984,"denomination":6521801,"makers":10,"status":"multi_input","ceiling_sats":null,"maker_gains":null,"network_fee":8740}
+{"txid":"2189d2075fd970da62e599c63f3e8fd0050d7cc2b8d7eda57444c69d5fca798f","height":978266,"timestamp":1796087382,"denomination":12500000,"makers":10,"status":"multi_input","ceiling_sats":null,"maker_gains":null,"network_fee":16569}
+{"txid":"3606f88dc925b541f139097b6e06db81fd9783ba2a1938110f89398cd4a17335","height":978266,"timestamp":1796087382,"denomination":16598439,"makers":6,"status":"multi_input","ceiling_sats":null,"maker_gains":null,"network_fee":5130}

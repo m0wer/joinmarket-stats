@@ -42513,5 +42513,16 @@
     "locked_sats": 50340516387,
     "bond_count": 75,
     "verification_available": true
+  },
+  {
+    "as_of": "2026-12-19T03:26:42.202025Z",
+    "makers": 106,
+    "offer_count": 130,
+    "advertised_bonded_makers": 79,
+    "bonded_makers": 79,
+    "reported_locked_sats": 50312056622,
+    "locked_sats": 50312056622,
+    "bond_count": 72,
+    "verification_available": true
   }
 ]
